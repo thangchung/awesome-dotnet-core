@@ -568,6 +568,7 @@ Follows best practices and conventions to provide you a SOLID development experi
 * [Sheller](https://github.com/twitchax/Sheller) - A .NET library that makes shelling out commands super easy and fluent.
 * [SmartFormat.NET](https://github.com/scottrippey/SmartFormat.NET) - An extensible replacement for string.Format.
 * Stocks
+  * [TA-Lib](https://ta-lib.org/api/csharp/) - Official .NET port of TA-Lib: 200+ technical indicators and candlestick patterns with batch and streaming APIs, in pure managed C# verified to match the C reference implementation.
   * [Trady](https://github.com/lppkarl/Trady) - Handy library for computing technical indicators, and it targets to be an automated trading system that provides stock data feeding, indicator computing, strategy building and automatic trading.
 * [System.Linq.Dynamic.Core](https://github.com/StefH/System.Linq.Dynamic.Core) - The .NET Standard (.NET Core) version from the System Linq Dynamic functionality.
 * Validation

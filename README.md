@@ -706,6 +706,7 @@ Follows best practices and conventions to provide you a SOLID development experi
 * [OwaspHeaders](https://github.com/GaProgMan/OwaspHeaders.Core) - .NET Core middleware for injecting the Owasp recommended HTTP Headers for increased security.
 * [Security](https://github.com/aspnet/Security) - Middleware for security and authorization of web apps.
 * [SecurityHeaders](https://github.com/andrewlock/NetEscapades.AspNetCore.SecurityHeaders) - Small package to allow adding security headers to ASP.NET Core websites.
+* [TrustComponent .NET SDK](https://github.com/trustcomponent/trustcomponent-dotnet) - Server-side CAPTCHA verification for ASP.NET Core, with APIs for consent, web analytics, monitoring, and VAT validation.
 
 ### Searching
 * [Algolia.Search](https://github.com/algolia/algoliasearch-client-csharp) - Repository for the official Algolia .NET client.

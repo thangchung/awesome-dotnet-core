@@ -461,6 +461,7 @@ Follows best practices and conventions to provide you a SOLID development experi
 * [Unity](https://github.com/unitycontainer/unity) - A lightweight, extensible dependency injection container.
 
 ### Logging
+* [AuditLogLib.AspNetCore](https://github.com/Darex97/audit-log-library) - Receives user action logs from the browser over SignalR or HTTP. Comes with an npm client that keeps entries in IndexedDB while offline and sends them when the connection is back.
 * [common-logging](https://github.com/net-commons/common-logging) - Portable logging abstraction for .NET.
 * [dnxcore-logging-logstash](https://github.com/jvandevelde/dnxcore-logging-logstash) - Logstash logging extension for .NET Core applications with UDP and Redis transports.
 * [ElmahCore](https://github.com/ElmahCore/ElmahCore) - Error logging library that includes features like error filtering and the ability to view the error log from a web page.
